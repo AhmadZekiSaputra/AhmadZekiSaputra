@@ -6,9 +6,13 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=AhmadZekiSaputra&style=for-the-badge&color=0891B2&label=PROFILE+VISITS"/>
-<img src="https://img.shields.io/github/followers/AhmadZekiSaputra?style=for-the-badge&color=7C3AED&label=FOLLOWERS&logo=github"/>
+<div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=AhmadZekiSaputra&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;title_color=2563EB&amp;icon_color=2563EB" alt="GitHub Statistics" />
+
+<img src="https://img.shields.io/github/followers/AhmadZekiSaputra?style=for-the-badge&amp;color=7C3AED&amp;label=FOLLOWERS&amp;logo=github" alt="GitHub Followers" />
+
+</div>
 <br/><br/>
 
 <a href="https://ahmadzekisaputra.github.io/Portofolio/"><img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-2563EB?style=for-the-badge"/></a>
