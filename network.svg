@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .label { font: 600 16px 'Segoe UI', Arial, sans-serif; fill: #E2E8F0; text-anchor: middle; }
+    .sub { font: 400 12px 'Courier New', monospace; fill: #22D3EE; text-anchor: middle; }
+    .title { font: 700 14px 'Courier New', monospace; fill: #22D3EE; letter-spacing: 3px; }
+    .link { stroke: #22D3EE; stroke-opacity: 0.45; stroke-width: 2; stroke-dasharray: 6 6; animation: dash 1.5s linear infinite; }
+    .led { animation: blink 1.4s steps(2) infinite; }
+    .led2 { animation: blink 1s steps(2) infinite; }
+    @keyframes dash { to { stroke-dashoffset: -24; } }
+    @keyframes blink { 50% { opacity: 0.2; } }
+  </style>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <text class="title" x="40" y="40">NETWORK TOPOLOGY</text>
+
+  <!-- Links -->
+  <line class="link" x1="215" y1="180" x2="330" y2="180"/>
+  <line class="link" x1="415" y1="180" x2="575" y2="180"/>
+  <line class="link" x1="670" y1="180" x2="880" y2="85"/>
+  <line class="link" x1="670" y1="180" x2="880" y2="180"/>
+  <line class="link" x1="670" y1="180" x2="880" y2="275"/>
+
+  <!-- Internet / Cloud -->
+  <circle cx="140" cy="180" r="110" fill="url(#glow)"/>
+  <g transform="translate(140,180)" fill="#3B82F6" fill-opacity="0.9">
+    <circle cx="-26" cy="4" r="22"/>
+    <circle cx="4" cy="-10" r="28"/>
+    <circle cx="34" cy="6" r="21"/>
+    <rect x="-46" y="4" width="102" height="22" rx="11"/>
+  </g>
+  <text class="label" x="140" y="250">Internet</text>
+  <text class="sub" x="140" y="270">WAN</text>
+
+  <!-- Router (MikroTik) -->
+  <circle cx="372" cy="180" r="60" fill="none" stroke="#22D3EE" stroke-width="2">
+    <animate attributeName="r" values="40;75" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(372,180)">
+    <line x1="-28" y1="-16" x2="-36" y2="-44" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"/>
+    <line x1="28" y1="-16" x2="36" y2="-44" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"/>
+    <rect x="-48" y="-16" width="96" height="36" rx="8" fill="#1E293B" stroke="#22D3EE" stroke-width="2"/>
+    <circle class="led" cx="-30" cy="2" r="4" fill="#22D3EE"/>
+    <circle class="led2" cx="-16" cy="2" r="4" fill="#4ADE80"/>
+    <circle class="led" cx="-2" cy="2" r="4" fill="#FACC15"/>
+    <rect x="14" y="-2" width="26" height="8" rx="2" fill="#334155"/>
+  </g>
+  <text class="label" x="372" y="250">MikroTik Router</text>
+  <text class="sub" x="372" y="270">Firewall + Routing</text>
+
+  <!-- Switch -->
+  <g transform="translate(622,180)">
+    <rect x="-48" y="-18" width="96" height="36" rx="6" fill="#1E293B" stroke="#A78BFA" stroke-width="2"/>
+    <g fill="#22D3EE">
+      <rect x="-38" y="-6" width="10" height="12" rx="1"/>
+      <rect x="-22" y="-6" width="10" height="12" rx="1"/>
+      <rect x="-6" y="-6" width="10" height="12" rx="1"/>
+      <rect x="10" y="-6" width="10" height="12" rx="1"/>
+      <rect x="26" y="-6" width="10" height="12" rx="1"/>
+    </g>
+  </g>
+  <text class="label" x="622" y="250">Switch</text>
+  <text class="sub" x="622" y="270">LAN</text>
+
+  <!-- Server -->
+  <g transform="translate(920,85)">
+    <rect x="-34" y="-34" width="68" height="20" rx="4" fill="#1E293B" stroke="#22D3EE" stroke-width="2"/>
+    <rect x="-34" y="-10" width="68" height="20" rx="4" fill="#1E293B" stroke="#22D3EE" stroke-width="2"/>
+    <rect x="-34" y="14" width="68" height="20" rx="4" fill="#1E293B" stroke="#22D3EE" stroke-width="2"/>
+    <circle class="led" cx="-22" cy="-24" r="3" fill="#4ADE80"/>
+    <circle class="led2" cx="-22" cy="0" r="3" fill="#4ADE80"/>
+    <circle class="led" cx="-22" cy="24" r="3" fill="#FACC15"/>
+  </g>
+  <text class="label" x="1010" y="82">Web Server</text>
+  <text class="sub" x="1010" y="102">PHP · Laravel · MySQL</text>
+
+  <!-- ESP32 IoT -->
+  <g transform="translate(920,180)">
+    <g stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round">
+      <line x1="-22" y1="-30" x2="-22" y2="-22"/><line x1="-8" y1="-30" x2="-8" y2="-22"/>
+      <line x1="8" y1="-30" x2="8" y2="-22"/><line x1="22" y1="-30" x2="22" y2="-22"/>
+      <line x1="-22" y1="22" x2="-22" y2="30"/><line x1="-8" y1="22" x2="-8" y2="30"/>
+      <line x1="8" y1="22" x2="8" y2="30"/><line x1="22" y1="22" x2="22" y2="30"/>
+    </g>
+    <rect x="-32" y="-22" width="64" height="44" rx="6" fill="#1E293B" stroke="#22D3EE" stroke-width="2"/>
+    <text x="0" y="5" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#22D3EE" text-anchor="middle">ESP32</text>
+  </g>
+  <text class="label" x="1010" y="177">IoT Device</text>
+  <text class="sub" x="1010" y="197">ESP32 · RFID · MQTT</text>
+
+  <!-- CCTV -->
+  <g transform="translate(920,275)">
+    <rect x="-36" y="-18" width="58" height="30" rx="6" fill="#1E293B" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="-14" cy="-3" r="8" fill="#0F172A" stroke="#A78BFA" stroke-width="2"/>
+    <circle class="led2" cx="-14" cy="-3" r="3" fill="#F87171"/>
+    <path d="M22 -8 L40 -14 L40 6 L22 0 Z" fill="#334155" stroke="#22D3EE" stroke-width="2"/>
+    <line x1="-6" y1="12" x2="-6" y2="28" stroke="#A78BFA" stroke-width="3"/>
+  </g>
+  <text class="label" x="1010" y="272">CCTV Camera</text>
+  <text class="sub" x="1010" y="292">Monitoring</text>
+
+  <!-- Data packets -->
+  <g fill="#22D3EE">
+    <circle r="5"><animateMotion dur="2s" repeatCount="indefinite" path="M215,180 L330,180"/></circle>
+    <circle r="5"><animateMotion dur="2s" begin="1s" repeatCount="indefinite" path="M215,180 L330,180"/></circle>
+    <circle r="5" fill="#A78BFA"><animateMotion dur="2.4s" repeatCount="indefinite" path="M415,180 L575,180"/></circle>
+    <circle r="5" fill="#A78BFA"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M415,180 L575,180"/></circle>
+    <circle r="5" fill="#4ADE80"><animateMotion dur="2.2s" repeatCount="indefinite" path="M670,180 L880,85"/></circle>
+    <circle r="5" fill="#4ADE80"><animateMotion dur="2.2s" begin="0.7s" repeatCount="indefinite" path="M670,180 L880,180"/></circle>
+    <circle r="5" fill="#4ADE80"><animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite" path="M670,180 L880,275"/></circle>
+  </g>
+</svg>
