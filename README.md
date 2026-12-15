@@ -1,9 +1,10 @@
 <div align="center">
 
 <a href="https://github.com/AhmadZekiSaputra">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=700&height=60&lines=Ahmad+Zeki+Saputra;IT+Support+%7C+Network+Engineer;Web+%26+Application+Developer" alt="Ahmad Zeki Saputra" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=800&height=60&lines=Ahmad+Zeki+Saputra;IT+Support+%7C+Network+Engineer;Web+and+Application+Developer;MikroTik+%7C+Laravel+%7C+Flutter+%7C+IoT" alt="Ahmad Zeki Saputra" />
 </a>
 
+<br>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=D3+Teknik+Komputer+%7C+Indonesia+🇮🇩;MikroTik+·+Laravel+·+Flutter+·+IoT" alt="subtitle" />
 
 <br>
