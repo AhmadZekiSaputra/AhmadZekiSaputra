@@ -10,12 +10,12 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=AhmadZekiSaputra&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Views"/>
+<img src="https://komarev.com/ghpvc/?username=AhmadZekiSaputra&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile Views"/>
 <img src="https://img.shields.io/github/followers/AhmadZekiSaputra?style=for-the-badge&color=7C3AED&label=FOLLOWERS" alt="Followers"/>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=700&height=40&lines=Hello+World!+I'm+Zeki;Building+Networks+and+Web+Apps;Always+Learning%2C+Always+Building" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=700&height=40&lines=Hello+World!+I'm+Zeki;Building+Networks%2C+Web+and+Mobile+Apps;Always+Learning%2C+Always+Building" alt="Typing animation"/>
 
 </div>
 
@@ -29,9 +29,15 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 ---
 
-## Network & IoT Topology
+## Developer Profile
 
-<img width="100%" src="network.svg" alt="Network Topology"/>
+<img width="100%" src="developer.svg" alt="Web, Application, and IoT Developer"/>
+
+---
+
+## Network and IoT Topology
+
+<img width="100%" src="network.svg" alt="Network and IoT Topology"/>
 
 ---
 
@@ -90,13 +96,13 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 ---
 
-## Tools & Technologies
+## Tools and Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,html,css,bootstrap,flutter,dart,cpp&perline=10" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,html,css,bootstrap,flutter,dart,cpp&perline=10" alt="Languages and Frameworks"/>
 <br><br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino&perline=10" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino&perline=10" alt="Development Tools"/>
 <br><br>
 <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik"/>
 <img src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" alt="Node-RED"/>
@@ -116,13 +122,19 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 | 03 | **Digital School Information System** | `Flutter` `Dart` `Web` | Aplikasi siswa dan sistem web guru: absensi GPS + selfie, ujian CBT, pengelolaan nilai, dan informasi akademik. |
 | 04 | **Smart Drop Point** (IoT) | `ESP32-CAM` `C++` | Perangkat berbasis ESP32-CAM untuk identifikasi dan pengelolaan barang dengan kamera dan pemrosesan data. |
 
+<div align="center">
+
+<a href="https://zerobug-two.vercel.app/"><img src="https://img.shields.io/badge/View_All_Projects-ZeroBug-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="View All Projects"/></a>
+
+</div>
+
 ---
 
 ## Certifications
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Google-IT%20Support%20Professional-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google"/>
+<img src="https://img.shields.io/badge/Google-IT%20Support%20Professional-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google IT Support"/>
 <img src="https://img.shields.io/badge/MikroTik-MTCNA-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MTCNA"/>
 <img src="https://img.shields.io/badge/BNSP-Network%20Administrator%20Madya-DC2626?style=for-the-badge" alt="BNSP"/>
 <img src="https://img.shields.io/badge/OPSWAT-Critical%20Infrastructure%20Protection-0EA5E9?style=for-the-badge" alt="OPSWAT"/>
@@ -136,10 +148,12 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmadZekiSaputra&show_icons=true&hide_border=true&theme=tokyonight&title_color=22D3EE&icon_color=7C3AED" alt="Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadZekiSaputra&layout=compact&hide_border=true&theme=tokyonight&title_color=22D3EE" alt="Languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmadZekiSaputra&show_icons=true&hide_border=true&theme=tokyonight&title_color=22D3EE&icon_color=7C3AED" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadZekiSaputra&layout=compact&hide_border=true&theme=tokyonight&title_color=22D3EE" alt="Top Languages"/>
 
-<img src="https://streak-stats.demolab.com?user=AhmadZekiSaputra&theme=tokyonight&hide_border=true" alt="Streak"/>
+<br>
+
+<img src="https://streak-stats.demolab.com?user=AhmadZekiSaputra&theme=tokyonight&hide_border=true" alt="Contribution Streak"/>
 
 </div>
 
@@ -151,12 +165,12 @@ Terbuka untuk **kesempatan kerja**, **kolaborasi proyek**, dan **diskusi seputar
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmadzekisaputra.github.io/Portofolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-zeki-saputra-a95a40378/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AhmadZekiSaputra)
+<a href="https://ahmadzekisaputra.github.io/Portofolio/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/ahmad-zeki-saputra-a95a40378/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/AhmadZekiSaputra"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<br>
+<br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!;Let's+build+something+great+together" alt="footer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!;Let's+build+something+great+together" alt="Footer"/>
 
 </div>
