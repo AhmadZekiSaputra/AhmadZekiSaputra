@@ -1,97 +1,125 @@
 ```html
 <div align="center">
 
-# AHMAD ZEKI SAPUTRA
+<!-- HEADER BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,30:075985,65:2563EB,100:7C3AED&text=AHMAD%20ZEKI%20SAPUTRA&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=NETWORKING%20ENGINEER%20%7C%20WEB%20%26%20APPLICATION%20DEVELOPER&descSize=14&descAlignY=58&animation=twinkling" alt="Ahmad Zeki Saputra Header"/>
 
-**IT Support | Network Engineer | Web & Application Developer**
+<!-- ANIMATED INTRO -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=900&height=55&lines=NETWORK+ENGINEERING+%F0%9F%8C%90;WEB+%26+APPLICATION+DEVELOPMENT+%F0%9F%92%BB;INTERNET+OF+THINGS+%F0%9F%93%A1;BUILDING+SMART+DIGITAL+SOLUTIONS+%E2%9A%A1" alt="Animated Introduction"/>
 
-Teknik Komputer · Indonesia
+<br/>
 
-<br>
+<!-- PROFILE BADGES -->
+<img src="https://komarev.com/ghpvc/?username=AhmadZekiSaputra&style=for-the-badge&color=0891B2&label=PROFILE+VISITS" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/AhmadZekiSaputra?style=for-the-badge&color=7C3AED&label=FOLLOWERS&logo=github" alt="GitHub Followers"/>
 
+<br/><br/>
+
+<!-- SOCIAL LINKS -->
 <a href="https://ahmadzekisaputra.github.io/Portofolio/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square" alt="Portfolio">
+<img src="https://img.shields.io/badge/MY_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/ahmad-zeki-saputra-a95a40378/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+<img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/AhmadZekiSaputra">
-  <img src="https://img.shields.io/badge/GitHub-Profile-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
 
 ---
 
-## Tentang Saya
+<!-- ABOUT ME -->
+<div align="center">
 
-Halo, saya **Ahmad Zeki Saputra**, lulusan D3 Teknik Komputer.
+# 👨‍💻 TENTANG SAYA
 
-Saya memiliki ketertarikan di bidang teknologi informasi, khususnya pengelolaan jaringan komputer, IT Support, pengembangan website dan aplikasi, serta Internet of Things (IoT).
+### IT Enthusiast | Technology Problem Solver
 
-Saya terbiasa mempelajari teknologi baru, melakukan troubleshooting perangkat dan jaringan, mengembangkan sistem berbasis web maupun mobile, serta mengintegrasikan perangkat keras dengan aplikasi.
+</div>
 
-Saat ini saya terus mengembangkan kemampuan dan pengalaman di bidang teknologi informasi melalui pekerjaan dan proyek pengembangan sistem.
+Halo! Saya **Ahmad Zeki Saputra**, lulusan D3 Teknik Komputer yang memiliki ketertarikan pada pengembangan dan penerapan teknologi informasi.
+
+Saya memiliki fokus pada pengelolaan infrastruktur jaringan, pemecahan masalah perangkat keras dan perangkat lunak, pengembangan website dan aplikasi, serta integrasi teknologi Internet of Things (IoT).
+
+Saya senang mempelajari teknologi baru, membangun sistem, menghubungkan berbagai perangkat, dan menciptakan solusi digital yang dapat mendukung kebutuhan operasional maupun bisnis.
 
 ---
 
-## Bidang Keahlian
+<!-- TECHNOLOGY DOMAINS -->
+<div align="center">
+
+# ⚡ BIDANG KEAHLIAN
+
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### Network & IT Support
+## 🌐 NETWORK ENGINEERING
 
-- MikroTik Router dan Firewall
-- Konfigurasi jaringan TCP/IP
-- Routing dan Switching
-- Subnetting
+<img src="https://img.shields.io/badge/NETWORK-ENGINEERING-06B6D4?style=for-the-badge&logo=cisco&logoColor=white" alt="Network Engineering"/>
+
+**Infrastruktur dan Konektivitas**
+
+- MikroTik Router & Firewall
+- TCP/IP dan Subnetting
+- Routing & Switching
 - Wireless dan Point-to-Point
-- Troubleshooting jaringan
-- Monitoring jaringan dan CCTV
-- Hardware dan Software Support
+- Network Troubleshooting
+- CCTV dan Network Monitoring
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### Web Development
+## 💻 WEB DEVELOPMENT
+
+<img src="https://img.shields.io/badge/WEB-DEVELOPMENT-818CF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web Development"/>
+
+**Website dan Sistem Backend**
 
 - PHP dan Laravel
-- PHP Native
-- MySQL
+- MySQL Database
 - HTML, CSS, JavaScript
 - Bootstrap
-- Pengembangan sistem informasi
-- Integrasi database
 - REST API Fundamentals
+- Sistem Informasi Berbasis Web
 
 </td>
 </tr>
+
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### Application Development
+## 📱 APPLICATION DEVELOPMENT
 
-- Flutter
-- Dart
-- Pengembangan aplikasi Android
-- Perancangan antarmuka aplikasi
-- Integrasi database
-- Pengembangan fitur aplikasi
+<img src="https://img.shields.io/badge/MOBILE-APPLICATION-C084FC?style=for-the-badge&logo=flutter&logoColor=white" alt="Application Development"/>
+
+**Pengembangan Aplikasi Mobile**
+
+- Flutter dan Dart
+- Mobile UI Development
+- Database Integration
+- Application Logic
+- System Integration
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### Internet of Things
+## 📡 INTERNET OF THINGS
+
+<img src="https://img.shields.io/badge/SMART-IOT-34D399?style=for-the-badge&logo=arduino&logoColor=white" alt="Internet of Things"/>
+
+**Perangkat Tertanam dan Sistem Pintar**
 
 - ESP32 dan Microcontroller
-- C++
-- MQTT
+- C++ Programming
+- MQTT Broker
 - Node-RED
-- RFID MFRC522
-- Integrasi perangkat IoT
-- Monitoring berbasis IoT
+- RFID Integration
+- IoT Monitoring
 
 </td>
 </tr>
@@ -99,109 +127,143 @@ Saat ini saya terus mengembangkan kemampuan dan pengalaman di bidang teknologi i
 
 ---
 
-## Tools & Technologies
+<!-- TECH STACK -->
+<div align="center">
 
-**Programming Languages**
+# 🧩 TEKNOLOGI DAN PERANGKAT
 
-<p>
-<img src="https://skillicons.dev/icons?i=php,cpp,dart,js,html,css" alt="Programming Languages">
-</p>
+### Programming & Application
 
-**Frameworks & Database**
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,bootstrap,flutter,dart&theme=dark" alt="Programming Skills"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=laravel,flutter,bootstrap,mysql" alt="Frameworks and Database">
-</p>
+### Infrastructure & Development Tools
 
-**Development Tools**
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,arduino,cpp&theme=dark" alt="Development Tools"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino" alt="Development Tools">
-</p>
+<br/><br/>
 
-**Network & IoT**
+<img src="https://img.shields.io/badge/MIKROTIK-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik"/>
+<img src="https://img.shields.io/badge/NODE--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" alt="Node-RED"/>
+<img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge" alt="MQTT"/>
 
-<p>
-<img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white" alt="MikroTik">
-<img src="https://img.shields.io/badge/Node--RED-8F0000?style=flat-square&logo=nodered&logoColor=white" alt="Node-RED">
-<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square" alt="MQTT">
-</p>
+</div>
 
 ---
 
-## Selected Projects
+<!-- PROJECTS -->
+<div align="center">
 
-### 01. Sistem Informasi Perpustakaan Nawasena – Web & IoT
+# 🚀 PROYEK UNGGULAN
 
-**Technologies:** Laravel, PHP, MySQL, ESP32, RFID, MQTT
+*Beberapa proyek pengembangan sistem dan penerapan teknologi.*
 
-Pengembangan sistem informasi perpustakaan berbasis web yang terintegrasi dengan perangkat Internet of Things. Sistem ini menggunakan ESP32 dan RFID MFRC522 untuk mendukung proses identifikasi dan otomatisasi layanan perpustakaan.
+</div>
 
-### 02. Payroll Management System
+### 🔹 01. Payroll Management System
 
-**Technologies:** PHP, MySQL, PhpSpreadsheet, DomPDF
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/DOMPDF-2563EB?style=flat-square" alt="DomPDF"/>
 
-Pengembangan aplikasi penggajian untuk membantu pengelolaan data karyawan, perhitungan gaji, impor data Excel, dan pembuatan slip gaji dalam format PDF. Sistem juga dikembangkan dengan kebutuhan pengiriman slip gaji melalui WhatsApp.
+Sistem penggajian digital untuk membantu pengelolaan data karyawan, perhitungan gaji, impor data Excel, serta pembuatan slip gaji dalam format PDF.
 
-### 03. Digital School Information System
+### 🔹 02. Library Information System – Web & IoT
 
-**Technologies:** Flutter, Dart, Web Application
+<img src="https://img.shields.io/badge/LARAVEL-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square" alt="ESP32"/>
+<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square" alt="MQTT"/>
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
 
-Pengembangan sistem informasi sekolah yang mencakup aplikasi siswa dan sistem web guru. Fitur yang direncanakan meliputi absensi berbasis GPS dan selfie, ujian CBT, pengelolaan nilai, serta informasi akademik.
+Sistem informasi perpustakaan berbasis web yang terintegrasi dengan perangkat IoT menggunakan ESP32, RFID MFRC522, MQTT, dan perangkat elektronik pendukung otomatisasi.
 
-### 04. Smart Drop Point
+### 🔹 03. Digital School Information System
 
-**Technologies:** ESP32-CAM, C++, IoT
+<img src="https://img.shields.io/badge/FLUTTER-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/WEB_APPLICATION-2563EB?style=flat-square" alt="Web Application"/>
 
-Pengembangan perangkat berbasis ESP32-CAM untuk mendukung proses identifikasi barang menggunakan kamera dan teknologi pemrosesan data.
+Platform digital sekolah dengan fitur absensi berbasis GPS dan selfie, ujian berbasis komputer (CBT), pengelolaan nilai, serta informasi akademik untuk mendukung kegiatan sekolah.
 
-<br>
+### 🔹 04. Smart Drop Point – IoT
+
+<img src="https://img.shields.io/badge/ESP32--CAM-E7352C?style=flat-square" alt="ESP32 CAM"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+
+Pengembangan perangkat pintar berbasis ESP32-CAM untuk identifikasi dan pengelolaan barang menggunakan teknologi kamera dan pemrosesan data.
 
 <div align="center">
 
 <a href="https://zerobug-two.vercel.app/">
-  <img src="https://img.shields.io/badge/Lihat_Portofolio_Proyek-2563EB?style=flat-square" alt="Project Portfolio">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Projects"/>
 </a>
 
 </div>
 
 ---
 
-## Certifications
-
-- Google IT Support Professional Certificate
-- MikroTik Certified Network Associate (MTCNA)
-- Network Administrator Madya – BNSP
-- OPSWAT Critical Infrastructure Protection
-- IBM Threat Intelligence and Hunting
-
----
-
-## GitHub Statistics
-
+<!-- CERTIFICATIONS -->
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AhmadZekiSaputra&show_icons=true&hide_border=true&theme=default&title_color=2563EB&icon_color=2563EB" alt="GitHub Statistics">
+# 🏆 SERTIFIKASI PROFESIONAL
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadZekiSaputra&layout=compact&hide_border=true&theme=default&title_color=2563EB" alt="Most Used Languages">
+<img src="https://img.shields.io/badge/GOOGLE-IT_SUPPORT-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google IT Support"/>
+
+<img src="https://img.shields.io/badge/MIKROTIK-MTCNA-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MTCNA"/>
+
+<img src="https://img.shields.io/badge/BNSP-NETWORK_ADMINISTRATOR-0EA5E9?style=for-the-badge" alt="BNSP Network Administrator"/>
+
+<img src="https://img.shields.io/badge/OPSWAT-CRITICAL_INFRASTRUCTURE-008F8F?style=for-the-badge" alt="OPSWAT"/>
+
+<img src="https://img.shields.io/badge/IBM-THREAT_INTELLIGENCE-1261FE?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Threat Intelligence"/>
 
 </div>
 
 ---
 
-## Contact
-
-Terbuka untuk kesempatan kerja, kolaborasi proyek, dan diskusi seputar teknologi informasi.
-
-- **Portfolio:** [ahmadzekisaputra.github.io/Portofolio](https://ahmadzekisaputra.github.io/Portofolio/)
-- **LinkedIn:** [Ahmad Zeki Saputra](https://www.linkedin.com/in/ahmad-zeki-saputra-a95a40378/)
-- **GitHub:** [AhmadZekiSaputra](https://github.com/AhmadZekiSaputra)
-
+<!-- GITHUB ANALYTICS -->
 <div align="center">
+
+# 📊 STATISTIK GITHUB
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AhmadZekiSaputra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadZekiSaputra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=AhmadZekiSaputra&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=F97316&currStreakLabel=22D3EE" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
-*Ahmad Zeki Saputra · IT & Technology*
+<!-- CONNECT -->
+<div align="center">
+
+# 🌌 HUBUNGI SAYA
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=45&lines=Connecting+Networks.;Developing+Applications.;Creating+Digital+Solutions." alt="Closing Animation"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/ahmad-zeki-saputra-a95a40378/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://ahmadzekisaputra.github.io/Portofolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+
+<a href="https://github.com/AhmadZekiSaputra">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+**THANK YOU FOR VISITING MY PROFILE**
+
+*Connecting Technology, Building Solutions.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:2563EB,100:0891B2&height=120&section=footer&animation=twinkling" alt="Footer Banner"/>
 
 </div>
 ```
