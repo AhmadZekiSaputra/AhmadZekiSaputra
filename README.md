@@ -21,7 +21,7 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 Halo, saya **Ahmad Zeki Saputra**, lulusan **D3 Teknik Komputer**.
 
@@ -29,13 +29,19 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 ---
 
-## 🧠 Technical Skills
+## Network & IoT Topology
+
+<img width="100%" src="network.svg" alt="Network Topology"/>
+
+---
+
+## Technical Skills
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Network Engineering
+### Network Engineering
 - MikroTik Router & Firewall
 - TCP/IP dan Subnetting
 - Routing & Switching
@@ -46,7 +52,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 </td>
 <td width="50%" valign="top">
 
-### 💻 Web Development
+### Web Development
 - PHP & PHP Native
 - Laravel Framework
 - MySQL Database
@@ -60,7 +66,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 <tr>
 <td width="50%" valign="top">
 
-### 📱 Application Development
+### Application Development
 - Flutter & Dart
 - Mobile UI Development
 - Database Integration
@@ -70,7 +76,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 </td>
 <td width="50%" valign="top">
 
-### 🔌 Internet of Things
+### Internet of Things
 - ESP32 & Microcontroller
 - C++ Programming
 - MQTT Broker
@@ -84,7 +90,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 <div align="center">
 
@@ -101,7 +107,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 ---
 
-## 🚀 Selected Projects
+## Selected Projects
 
 | # | Project | Tech Stack | Deskripsi |
 |:-:|---------|------------|-----------|
@@ -112,7 +118,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 ---
 
-## 🏅 Certifications
+## Certifications
 
 <div align="center">
 
@@ -126,7 +132,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -139,7 +145,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 ---
 
-## 📫 Contact
+## Contact
 
 Terbuka untuk **kesempatan kerja**, **kolaborasi proyek**, dan **diskusi seputar teknologi informasi**.
 
