@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="typeclip">
+      <rect x="80" y="205" width="0" height="40">
+        <animate attributeName="width" values="0;640;640;0" keyTimes="0;0.45;0.85;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .name { font: 800 58px 'Segoe UI', Arial, sans-serif; fill: url(#txt); letter-spacing: 2px; }
+    .role { font: 600 22px 'Segoe UI', Arial, sans-serif; fill: #E2E8F0; letter-spacing: 1px; }
+    .code { font: 500 22px 'Courier New', monospace; fill: #22D3EE; }
+    .fade { opacity: 0; animation: fadeUp 1.2s ease forwards; }
+    .d1 { animation-delay: .2s; }
+    .d2 { animation-delay: .7s; }
+    .float1 { animation: float 6s ease-in-out infinite; }
+    .float2 { animation: float 8s ease-in-out infinite reverse; }
+    .float3 { animation: float 7s ease-in-out infinite; }
+    .cursor { animation: blink 1s steps(2) infinite; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-18px); } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- Background -->
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <circle cx="1080" cy="80" r="220" fill="url(#glow)" class="float1"/>
+
+  <!-- Floating shapes -->
+  <circle class="float1" cx="1000" cy="230" r="46" fill="none" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="2"/>
+  <circle class="float2" cx="1130" cy="120" r="22" fill="#A78BFA" fill-opacity="0.5"/>
+  <rect class="float3" x="900" y="70" width="44" height="44" rx="8" fill="none" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="2" transform="rotate(20 922 92)"/>
+  <circle class="float3" cx="1200" cy="250" r="14" fill="#22D3EE" fill-opacity="0.6"/>
+
+  <!-- Network nodes -->
+  <g stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.5">
+    <line x1="880" y1="260" x2="1000" y2="230"/>
+    <line x1="1000" y1="230" x2="1130" y2="120"/>
+    <line x1="1130" y1="120" x2="1200" y2="250"/>
+  </g>
+
+  <!-- Text -->
+  <text class="name fade d1" x="80" y="120">AHMAD ZEKI SAPUTRA</text>
+  <text class="role fade d2" x="80" y="165">IT Support  |  Network Engineer  |  Web &amp; IoT Developer</text>
+
+  <g clip-path="url(#typeclip)">
+    <text class="code" x="80" y="232">&gt; MikroTik · Laravel · Flutter · ESP32</text>
+  </g>
+  <rect class="cursor" x="728" y="212" width="12" height="26" fill="#22D3EE"/>
+</svg>
