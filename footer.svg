@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .thanks { font: 800 34px 'Segoe UI', Arial, sans-serif; fill: url(#txt); text-anchor: middle; letter-spacing: 2px; }
+    .sub { font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #E2E8F0; text-anchor: middle; letter-spacing: 1px; }
+    .code { font: 500 15px 'Courier New', monospace; fill: #22D3EE; text-anchor: middle; }
+    .node { animation: blink 2s ease-in-out infinite; }
+    .n2 { animation-delay: .5s; }
+    .n3 { animation-delay: 1s; }
+    .n4 { animation-delay: 1.5s; }
+    .link { stroke: #22D3EE; stroke-opacity: 0.35; stroke-width: 1.5; stroke-dasharray: 5 5; animation: dash 1.5s linear infinite; }
+    @keyframes blink { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+    @keyframes dash { to { stroke-dashoffset: -20; } }
+  </style>
+
+  <!-- Background -->
+  <rect width="1280" height="240" fill="url(#bg)"/>
+  <rect width="1280" height="240" fill="url(#grid)"/>
+
+  <!-- Waves (top edge, moving) -->
+  <g>
+    <path fill="#22D3EE" fill-opacity="0.15"
+      d="M0,36 Q160,6 320,36 T640,36 T960,36 T1280,36 T1600,36 T1920,36 T2240,36 T2560,36 V0 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#A78BFA" fill-opacity="0.18"
+      d="M0,26 Q160,56 320,26 T640,26 T960,26 T1280,26 T1600,26 T1920,26 T2240,26 T2560,26 V0 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="-640 0" to="0 0" dur="13s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#0B1120" fill-opacity="0.9"
+      d="M0,14 Q160,34 320,14 T640,14 T960,14 T1280,14 T1600,14 T1920,14 T2240,14 T2560,14 V0 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-640 0" dur="18s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Network nodes: left -->
+  <g>
+    <line class="link" x1="90" y1="150" x2="190" y2="110"/>
+    <line class="link" x1="190" y1="110" x2="290" y2="165"/>
+    <circle class="node" cx="90" cy="150" r="6" fill="#22D3EE"/>
+    <circle class="node n2" cx="190" cy="110" r="8" fill="#A78BFA"/>
+    <circle class="node n3" cx="290" cy="165" r="6" fill="#22D3EE"/>
+  </g>
+
+  <!-- Network nodes: right -->
+  <g>
+    <line class="link" x1="990" y1="165" x2="1090" y2="110"/>
+    <line class="link" x1="1090" y1="110" x2="1190" y2="150"/>
+    <circle class="node n3" cx="990" cy="165" r="6" fill="#22D3EE"/>
+    <circle class="node n4" cx="1090" cy="110" r="8" fill="#A78BFA"/>
+    <circle class="node" cx="1190" cy="150" r="6" fill="#22D3EE"/>
+  </g>
+
+  <!-- Text -->
+  <text class="thanks" x="640" y="108">TERIMA KASIH SUDAH BERKUNJUNG</text>
+  <text class="sub" x="640" y="142">Ahmad Zeki Saputra  |  IT Support  |  Network  |  Web, Application &amp; IoT</text>
+  <text class="code" x="640" y="190">// Terbuka untuk kolaborasi dan diskusi teknologi</text>
+  <text class="code" x="640" y="214">exit(0);</text>
+</svg>
