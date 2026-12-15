@@ -1,10 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=AHMAD%20ZEKI%20SAPUTRA&fontSize=42&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=IT%20Support%20%7C%20Network%20Engineer%20%7C%20Web%20Developer&descSize=18&descAlignY=58" alt="header"/>
-
-<a href="https://github.com/AhmadZekiSaputra">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=800&height=50&lines=Hello+World!+I'm+Zeki;MikroTik+%7C+Laravel+%7C+Flutter+%7C+IoT;Building+Networks+and+Web+Apps;Always+Learning%2C+Always+Building" alt="typing"/>
-</a>
+<img width="100%" src="banner.svg" alt="Ahmad Zeki Saputra"/>
 
 <br>
 
@@ -17,21 +13,21 @@
 <img src="https://komarev.com/ghpvc/?username=AhmadZekiSaputra&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Views"/>
 <img src="https://img.shields.io/github/followers/AhmadZekiSaputra?style=for-the-badge&color=7C3AED&label=FOLLOWERS" alt="Followers"/>
 
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=700&height=40&lines=Hello+World!+I'm+Zeki;Building+Networks+and+Web+Apps;Always+Learning%2C+Always+Building" alt="typing"/>
+
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
+---
 
 ## 👋 About Me
-
-<img align="right" width="260" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=22D3EE&background=0D111780&width=260&height=120&lines=%24+whoami;ahmad_zeki;%24+cat+skills.txt;network+%2B+web+%2B+iot;%24+status;open+to+work+%E2%9C%85" alt="terminal"/>
 
 Halo, saya **Ahmad Zeki Saputra**, lulusan **D3 Teknik Komputer**.
 
 Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan website dan aplikasi**, serta **integrasi Internet of Things (IoT)**. Saya terbiasa mempelajari teknologi baru, melakukan troubleshooting perangkat keras dan lunak, mengelola jaringan komputer, dan membangun sistem untuk mendukung kebutuhan operasional.
 
-<br clear="right"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
+---
 
 ## 🧠 Technical Skills
 
@@ -86,15 +82,15 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
+---
 
 ## 🛠️ Tools & Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,html,css,bootstrap,flutter,dart,cpp&perline=10&theme=dark" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,html,css,bootstrap,flutter,dart,cpp&perline=10" alt="Languages"/>
 <br><br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino&perline=10&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino&perline=10" alt="Tools"/>
 <br><br>
 <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik"/>
 <img src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" alt="Node-RED"/>
@@ -103,7 +99,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
+---
 
 ## 🚀 Selected Projects
 
@@ -114,7 +110,7 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 | 03 | **Digital School Information System** | `Flutter` `Dart` `Web` | Aplikasi siswa dan sistem web guru: absensi GPS + selfie, ujian CBT, pengelolaan nilai, dan informasi akademik. |
 | 04 | **Smart Drop Point** (IoT) | `ESP32-CAM` `C++` | Perangkat berbasis ESP32-CAM untuk identifikasi dan pengelolaan barang dengan kamera dan pemrosesan data. |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
+---
 
 ## 🏅 Certifications
 
@@ -128,22 +124,20 @@ Saya berfokus pada **infrastruktur jaringan**, **IT Support**, **pengembangan we
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
+---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmadZekiSaputra&show_icons=true&hide_border=true&theme=tokyonight&title_color=22D3EE&icon_color=7C3AED&bg_color=0d1117" alt="Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadZekiSaputra&layout=compact&hide_border=true&theme=tokyonight&title_color=22D3EE&bg_color=0d1117" alt="Languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmadZekiSaputra&show_icons=true&hide_border=true&theme=tokyonight&title_color=22D3EE&icon_color=7C3AED" alt="Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadZekiSaputra&layout=compact&hide_border=true&theme=tokyonight&title_color=22D3EE" alt="Languages"/>
 
-<img src="https://streak-stats.demolab.com?user=AhmadZekiSaputra&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AhmadZekiSaputra&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=22D3EE&line=7C3AED&point=ffffff" alt="Activity Graph"/>
+<img src="https://streak-stats.demolab.com?user=AhmadZekiSaputra&theme=tokyonight&hide_border=true" alt="Streak"/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
+---
 
 ## 📫 Contact
 
@@ -155,8 +149,8 @@ Terbuka untuk **kesempatan kerja**, **kolaborasi proyek**, dan **diskusi seputar
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-zeki-saputra-a95a40378/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AhmadZekiSaputra)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!;Let's+build+something+great+together" alt="footer"/>
+<br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=120&section=footer" alt="footer wave"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!;Let's+build+something+great+together" alt="footer"/>
 
 </div>
