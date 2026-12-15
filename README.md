@@ -57,6 +57,12 @@ ESP32, RFID, MQTT, dan Node-RED
 
 ---
 
+## Cara Saya Menghubungkan Sistem
+
+<img width="100%" src="network.svg" alt="Network and IoT Topology"/>
+
+---
+
 ## Sedang Saya Kerjakan
 
 | Fokus | Keterangan |
@@ -96,14 +102,6 @@ Detail proyek, pengalaman, dan sertifikasi saya tersedia di portofolio.
 
 </div>
 
----
-
-<div align="center">
-
-**Terbuka untuk kolaborasi, diskusi teknologi, dan kesempatan kerja.**
-
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Terima+kasih+sudah+berkunjung;Sampai+jumpa+di+proyek+berikutnya" alt="Footer"/>
-
-</div>
+<img width="100%" src="footer.svg" alt="Terima kasih sudah berkunjung"/>
