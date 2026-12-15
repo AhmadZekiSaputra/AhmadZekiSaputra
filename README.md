@@ -1,115 +1,49 @@
+<!-- HEADER BANNER ANIMASI GELOMBANG & TYPING -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b1f,100:00ff41&height=220&section=header&text=Ahmad%20Zeki%20Saputra&fontSize=42&fontColor=00FF41&fontAlignY=38&desc=Web%20Developer%20%7C%20Backend%20%26%20Network%20Enthusiast&descAlignY=58&descColor=8b949e&animation=fadeIn" width="100%" />
 
-<a href="https://github.com/AhmadZekiSaputra">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=700&color=00FF41&background=0D1117&center=true&vCenter=true&width=700&height=60&lines=>_+Hello,+World!;>_+sudo+become+developer;>_+php+artisan+build+awesome;>_+while(alive)+{+code();+}" alt="Typing SVG" />
-</a>
+  <a href="https://github.com/AhmadZekiSaputra">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=00FF41&background=0D111700&center=true&vCenter=true&width=750&height=45&lines=%5BSYSTEM_INIT%5D+Welcome+to+my+engineering+node...;root%40surabaya%3A~%23+php+artisan+serve+--host%3D0.0.0.0;root%40surabaya%3A~%23+ping+-c+4+production-server.local;while(alive)+%7B+build()%3B+deploy()%3B+packet_sniff()%3B+%7D" alt="Typing SVG" />
+  </a>
 
-![Views](https://komarev.com/ghpvc/?username=AhmadZekiSaputra&color=00ff41&style=for-the-badge&label=VISITORS)
-![Followers](https://img.shields.io/github/followers/AhmadZekiSaputra?style=for-the-badge&color=00ff41&logo=github&logoColor=black&labelColor=0d1117)
-
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=AhmadZekiSaputra&color=00ff41&style=for-the-badge&label=NODE+TRAFFIC" alt="Views" />
+    <img src="https://img.shields.io/github/followers/AhmadZekiSaputra?style=for-the-badge&color=00ff41&logo=github&logoColor=black&labelColor=0d1117" alt="Followers" />
+    <img src="https://img.shields.io/badge/UPTIME-99.9%25-00ff41?style=for-the-badge&logo=statuspage&logoColor=black&labelColor=0d1117" alt="Uptime" />
+  </p>
 </div>
 
 ---
 
-## 👨‍💻 whoami
+## 🧠 System Architecture & Identity (`whoami`)
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
 
 ```php
 <?php
 
-class Developer
+namespace Surabaya\Engineering;
+
+class DeveloperNode extends NetworkEngineer
 {
     public string $name     = "Ahmad Zeki Saputra";
-    public string $role     = "Web Developer";
-    public string $location = "Surabaya, Indonesia 🇮🇩";
+    public string $role     = "Web Developer & Network Enthusiast";
+    public string $location = "Surabaya, Indonesia 🇮🇩 [ID-SUB]";
+    public string $ip_addr  = "192.168.1.100/24";
 
-    public array $skills = ["PHP", "MySQL", "JavaScript", "Bootstrap", "Git"];
+    public array $coreStack = [
+        "Backend"  => ["PHP", "Laravel", "MySQL", "REST API"],
+        "Frontend" => ["JavaScript", "Bootstrap", "HTML5", "CSS3"],
+        "Network"  => ["TCP/IP", "Routing", "MikroTik", "Linux Server"]
+    ];
 
-    public string $currentProject = "Payroll Management System";
-    public array  $learning       = ["Laravel", "REST API", "Docker"];
+    public string $activeDeployment = "Payroll Management System v1.0";
+    public string $fuel             = "Kopi ☕ + Packet Loss 0% 📡 + Git Push 🚀";
 
-    public string $fuel = "Kopi ☕ + Bug 🐛 + Deadline ⏰";
-
-    public function work(): string
+    public function execute(): string
     {
-        return "Debugging at 2 AM, because it works on my machine™";
+        return "Building scalable web systems & packet-routing at 2 AM.";
     }
 }
-```
-
----
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
-</div>
-
----
-
-## 🖥️ Terminal Status
-
-```bash
-$ git status
-On branch main
-Your branch is up to date with 'origin/main'.
-
-$ ./current_project.sh
-[✔] Database & admin setup
-[✔] Login system
-[ ] Import Excel         ← in progress
-[ ] Generate PDF payslip
-[ ] Bulk WhatsApp sender
-
-$ echo "Keep coding..."
-```
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=AhmadZekiSaputra&show_icons=true&theme=merko&hide_border=true&bg_color=0d1117" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadZekiSaputra&layout=compact&theme=merko&hide_border=true&bg_color=0d1117" />
-
-<img src="https://streak-stats.demolab.com?user=AhmadZekiSaputra&theme=dark-green&hide_border=true&background=0d1117" />
-
-</div>
-
----
-
-## 😂 Programmer Life
-
-```text
- "It works on my machine."          ← kalimat paling sering diucapkan
- "Cuma ganti satu baris kok."       ← 3 jam kemudian...
- "Nanti saya rapikan kodenya."      ← tidak pernah
- Stack Overflow > Dokumentasi       ← fakta kehidupan
-```
-
----
-
-## 📫 Connect
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black)](mailto:emailkamu@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/usernamekamu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/usernamekamu)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=exit(0);+//+Thanks+for+visiting!" />
-
-</div>
